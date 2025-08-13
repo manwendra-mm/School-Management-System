@@ -16,5 +16,5 @@ In this Project we made a Program on ‘School Management System’. In which we
 ## Program walk-through:
 
 ### Menu:
-![Menu screen shot](ScreenShots\image.png)
+![Menu screen-shot](ScreenShots/image.png)
 
